@@ -12,7 +12,7 @@ RAVEN is a Flutter-first audio workspace for recording, organising, reviewing an
 
 ## Download
 
-[⬇ Download RAVEN APK](https://www.dropbox.com/scl/fi/m2fvbuz11alzrebv511ie/Raven.apk?rlkey=3ndcd0qlxljylclec52rf4g8u&st=uat0fpuc&dl=1)
+[⬇ Download RAVEN APK](https://github.com/KellyGlennIT/raven_recorder/releases/tag/Ravenrecorderapp)
 
 ### Quick build commands
 
